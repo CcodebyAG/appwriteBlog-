@@ -1,0 +1,12 @@
+#app{
+    background-color: rgb(232, 238, 234);
+}
+
+.browser-css p { margin-bottom: 1rem; color: black; }
+.browser-css h1 { font-size: 2rem; font-weight: bold; color: black; }
+.browser-css h2 { font-size: 1.5rem; font-weight: bold; color: black; }
+.browser-css h3 { font-size: 1.25rem; font-weight: bold; color: black; }
+.browser-css ul { list-style: disc; padding-left: 2rem; color: black; }
+.browser-css ol { list-style: decimal; padding-left: 2rem; color: black; }
+.browser-css a { color: blue; text-decoration: underline; }
+.browser-css img { max-width: 100%; }
